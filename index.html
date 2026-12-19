@@ -54,13 +54,16 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;paddi
 .kick::before{content:"";width:12px;height:12px;background:var(--acc);outline:1px solid var(--ink)}
 .logo{aspect-ratio:1/1;width:100%;max-width:400px;justify-self:end;border-radius:14px;overflow:hidden;outline:1px solid var(--line);box-shadow:0 40px 80px -40px rgba(0,0,0,.5);animation:float 7s ease-in-out infinite}
 .logo svg{display:block;width:100%;height:100%}
-.logo g{transform-origin:110px 360px;animation:sway 5s 2.2s ease-in-out infinite}
-.logo .crook{stroke-dasharray:420;animation:draw 1.8s .2s cubic-bezier(.6,0,.2,1) backwards}
-.logo .spark{stroke-dasharray:26 800;stroke-dashoffset:30;animation:spark 5s 2.2s cubic-bezier(.5,0,.3,1) infinite}
+.logo g{transform-origin:110px 360px;animation:recoil .5s 1.75s cubic-bezier(.3,1.4,.5,1) backwards}
+.logo .crook{stroke-dasharray:420;animation:draw 1.5s .25s cubic-bezier(.6,0,.95,.5) backwards}
+.logo .bub,.logo .ring{transform-box:fill-box;transform-origin:center}
+.logo .bub{animation:pop .55s 1.72s cubic-bezier(.3,1.6,.5,1) backwards}
+.logo .ring{opacity:0;animation:ring .7s 1.78s ease-out}
 @keyframes draw{from{stroke-dashoffset:420}}
-@keyframes sway{0%,100%{transform:rotate(0)}30%{transform:rotate(2.5deg)}65%{transform:rotate(-2deg)}}
-@keyframes spark{0%{stroke-dashoffset:30;opacity:0}8%{opacity:1}55%{opacity:1}65%,100%{stroke-dashoffset:-410;opacity:0}}
-@media (prefers-reduced-motion:reduce){.logo svg .crook{animation:draw 1.8s .2s cubic-bezier(.6,0,.2,1) backwards!important}.logo .spark{opacity:0}}
+@keyframes pop{0%{transform:scale(0)}50%{transform:scale(1.7,1.5)}72%{transform:scale(.82,.9)}100%{transform:scale(1)}}
+@keyframes ring{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(3.4)}}
+@keyframes recoil{0%{transform:none}35%{transform:scale(1.035,.965)}70%{transform:scale(.99,1.01)}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){.logo svg .crook{animation:draw 1.5s .25s cubic-bezier(.6,0,.95,.5) backwards!important}.logo svg .bub{animation:pop .55s 1.72s cubic-bezier(.3,1.6,.5,1) backwards!important}}
 @keyframes float{50%{transform:translateY(-10px)}}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.logo{justify-self:start;max-width:220px;order:-1}.brand span{font-size:15px}}
 </style>
@@ -76,7 +79,7 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;paddi
 <p class="lead"><span class="en">I connect people, make games and shepherd production... I pour my ideas and experience into how you create and how you produce, so things actually get made.</span><span class="es">Conecto personas, hago juegos y acompaño la producción... vuelco mis ideas y mi experiencia en la forma de crear y de producir, para que las cosas salgan.</span></p>
 <div class="ctas"><a class="cta" href="https://www.linkedin.com/search/results/all/?keywords=Diego%20Debenedetti%20Game%20Shepherd"><span class="en">Talk to me on LinkedIn</span><span class="es">Hablemos en LinkedIn</span><i>→</i></a><a class="cta alt" href="mailto:teddygameshepherd@gmail.com"><span class="en">Send me an email</span><span class="es">Mandame un email</span><i>→</i></a></div>
 </div>
-<div class="logo"><svg viewBox="0 0 400 400" role="img" aria-label="Game Shepherd logo"><rect width="400" height="400" fill="#111"/><g fill="none" stroke-linecap="round"><path class="crook" d="M110 360V130a50 50 0 1 1 100 0v14" stroke="#f2f2ef" stroke-width="10"/><path class="spark" d="M110 360V130a50 50 0 1 1 100 0v14" stroke="#ffe600" stroke-width="10"/></g></svg></div>
+<div class="logo"><svg viewBox="0 0 400 400" role="img" aria-label="Game Shepherd logo"><rect width="400" height="400" fill="#111"/><g fill="none" stroke-linecap="round"><path class="crook" d="M110 360V130a50 50 0 1 1 100 0v14" stroke="#f2f2ef" stroke-width="10"/><circle class="ring" cx="210" cy="146" r="13" stroke="#ffe600" stroke-width="3"/><circle class="bub" cx="210" cy="146" r="13" fill="#ffe600"/></g></svg></div>
 </header>
 
 <style>
