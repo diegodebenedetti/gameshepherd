@@ -56,13 +56,15 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;paddi
 .logo svg{display:block;width:100%;height:100%}
 .logo .all{transform-origin:110px 360px;animation:recoil .28s .9s cubic-bezier(.2,1.4,.4,1)}
 .logo .crook{stroke-dasharray:420;animation:draw .65s .15s cubic-bezier(.7,0,1,.6) backwards}
-.logo .bub,.logo .rays{opacity:0;transform-box:fill-box;transform-origin:center}
+.logo .halo{animation:halo .36s .88s cubic-bezier(.16,1,.3,1)}
+.logo .bub,.logo .rays,.logo .halo{opacity:0;transform-box:fill-box;transform-origin:center}
 .logo .bub{animation:pop .2s .78s cubic-bezier(.2,.9,.3,1)}.logo .rays{animation:rays .28s .9s cubic-bezier(.16,1,.3,1)}
 @keyframes draw{from{stroke-dashoffset:420}}
 @keyframes pop{0%{opacity:1;transform:scale(.4)}60%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.25)}}
-@keyframes rays{0%{opacity:.95;transform:scale(.55)}45%{opacity:.9}100%{opacity:0;transform:scale(1.2)}}
+@keyframes rays{0%{opacity:.6;transform:scale(.55)}45%{opacity:.55}100%{opacity:0;transform:scale(1.2)}}
+@keyframes halo{0%{opacity:.13;transform:scale(.5)}100%{opacity:0;transform:scale(1.9)}}
 @keyframes recoil{0%,100%{transform:none}40%{transform:scale(1.012,.988)}}
-@media (prefers-reduced-motion:reduce){.logo svg .crook{animation:draw .65s .15s cubic-bezier(.7,0,1,.6) backwards!important}.logo svg .bub{animation:pop .2s .78s cubic-bezier(.2,.9,.3,1)!important}.logo svg .rays{animation:rays .28s .9s cubic-bezier(.16,1,.3,1)!important}}
+@media (prefers-reduced-motion:reduce){.logo svg .crook{animation:draw .65s .15s cubic-bezier(.7,0,1,.6) backwards!important}.logo svg .bub{animation:pop .2s .78s cubic-bezier(.2,.9,.3,1)!important}.logo svg .rays{animation:rays .28s .9s cubic-bezier(.16,1,.3,1)!important}.logo svg .halo{animation:halo .36s .88s cubic-bezier(.16,1,.3,1)!important}}
 @keyframes float{50%{transform:translateY(-10px)}}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.logo{justify-self:start;max-width:220px;order:-1}.brand span{font-size:15px}}
 </style>
@@ -78,7 +80,7 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:12px;paddi
 <p class="lead"><span class="en">I connect people, make games and shepherd production... I pour my ideas and experience into how you create and how you produce, so things actually get made.</span><span class="es">Conecto personas, hago juegos y acompaño la producción... vuelco mis ideas y mi experiencia en la forma de crear y de producir, para que las cosas salgan.</span></p>
 <div class="ctas"><a class="cta" href="https://www.linkedin.com/search/results/all/?keywords=Diego%20Debenedetti%20Game%20Shepherd"><span class="en">Talk to me on LinkedIn</span><span class="es">Hablemos en LinkedIn</span><i>→</i></a><a class="cta alt" href="mailto:teddygameshepherd@gmail.com"><span class="en">Send me an email</span><span class="es">Mandame un email</span><i>→</i></a></div>
 </div>
-<div class="logo"><svg viewBox="0 0 400 400" role="img" aria-label="Game Shepherd logo"><rect width="400" height="400" fill="#111"/><g class="all" fill="none" stroke-linecap="round"><path class="crook" d="M110 360V130a50 50 0 1 1 100 0v14" stroke="#f2f2ef" stroke-width="10"/><circle class="bub" cx="210" cy="146" r="8" fill="#f2f2ef"/><g class="rays" stroke="#f2f2ef" stroke-width="2"><path d="M222.1 153.0L227.3 156.0"/><path d="M210.0 160.0L210.0 166.0"/><path d="M197.9 153.0L192.7 156.0"/><path d="M197.9 139.0L192.7 136.0"/><path d="M210.0 132.0L210.0 126.0"/><path d="M222.1 139.0L227.3 136.0"/></g></g></svg></div>
+<div class="logo"><svg viewBox="0 0 400 400" role="img" aria-label="Game Shepherd logo"><rect width="400" height="400" fill="#111"/><g class="all" fill="none" stroke-linecap="round"><path class="crook" d="M110 360V130a50 50 0 1 1 100 0v14" stroke="#f2f2ef" stroke-width="10"/><circle class="halo" cx="210" cy="146" r="14" fill="#f2f2ef"/><circle class="bub" cx="210" cy="146" r="8" fill="#f2f2ef"/><g class="rays" stroke="#f2f2ef" stroke-width="1.4"><path d="M222.1 153.0L227.3 156.0"/><path d="M210.0 160.0L210.0 166.0"/><path d="M197.9 153.0L192.7 156.0"/><path d="M197.9 139.0L192.7 136.0"/><path d="M210.0 132.0L210.0 126.0"/><path d="M222.1 139.0L227.3 136.0"/></g></g></svg></div>
 </header>
 
 <style>
