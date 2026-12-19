@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teddy Game Shepherd</title>
+<meta name="claude:search" content="A clean, premium one-page personal brand site for a game producer who calls himself a game shepherd, aimed at game creators, gamers and studios. Visitors see how he helps with production advice, his production method and building a game, the games he has worked on and his path, then reach him on LinkedIn or by email. It switches between English and Spanish and has light scroll animations.">
+<meta name="description" content="Diego (Teddy) Debenedetti, Game Shepherd. Game producer making games with gamers: production advice, the GameAgile production method for studios, and help building your game from idea to launch. Productor de videojuegos en Uruguay.">
+<meta name="keywords" content="Game Shepherd, Teddy Game Shepherd, Diego Debenedetti, game producer, technical producer, creative producer, game production advice, game production consultant, GameAgile, agile game development, indie game help, how to make a game, game studio production method, Unity, Unreal Engine, LiveOps, console certification, BitLife, Spikeball, Disney Emoji Blitz, Panda Pop, Snoopy Pop, TurtleEngine, productor de videojuegos, consejos de producción de juegos, cómo hacer un videojuego, desarrollo de juegos Uruguay">
+<meta name="author" content="Diego (Teddy) Debenedetti">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Teddy Game Shepherd · Making Games with Gamers">
+<meta property="og:description" content="Game producer helping creators and studios turn ideas into finished games. Production advice, GameAgile, and how to build your game.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Diego Debenedetti","alternateName":["Teddy","Teddy Game Shepherd","Game Shepherd"],"jobTitle":"Game Producer","description":"Game producer making games with gamers. Helps creators and studios with production advice, the GameAgile production method and building games from idea to launch.","email":"mailto:teddygameshepherd@gmail.com","address":{"@type":"PostalAddress","addressCountry":"UY"},"knowsLanguage":["en","es"],"knowsAbout":["Game production","Technical production","Creative production","GameAgile","Agile game development","Rapid prototyping","LiveOps","Console certification","Unity","Unreal Engine","C#","Agentic development"],"worksFor":{"@type":"Organization","name":"Trick Studios"},"alumniOf":[{"@type":"Organization","name":"Jam City"},{"@type":"Organization","name":"Turtle Games"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161615);--ink:light-dark(#111,#f2f2ef);--mute:light-dark(#62625e,#a6a6a0);--plane:light-dark(#f3f3f0,#232321);--line:light-dark(#e2e2dd,#33332f);--acc:#ffe600;--accInk:#111;--pad:clamp(64px,9vw,128px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.w{max-width:1160px;margin:0 auto;padding-inline:clamp(20px,5vw,56px)}
+section{padding-block:var(--pad)}
+h1,h2,h3{font-weight:500;line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,48px);margin-bottom:clamp(28px,4vw,48px)}
+p{margin:0;text-wrap:pretty}a{color:inherit}
+[data-lang=es] .en,[data-lang=en] .es{display:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--accInk);text-decoration:none;font-weight:700;padding:15px 26px;min-height:48px;border-radius:999px;transition:transform .25s ease,box-shadow .25s ease}
+.cta i{font-style:normal;transition:transform .25s ease}
+.cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(0,0,0,.45)}.cta:hover i{transform:translateX(5px)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.cta.alt{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.mail{display:block;margin-top:14px;font-size:15px;color:var(--mute);user-select:all}
+.cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-lang="en">
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;font-weight:600}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{flex:none;border-radius:6px;outline:1px solid var(--line)}
+.tg{display:flex;flex:none;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--plane)}
+.tg button{font:inherit;font-size:14px;font-weight:600;background:none;color:var(--mute);border:0;padding:0 16px;min-height:38px;min-width:48px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.tg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tg button:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(32px,6vw,88px);align-items:center;padding-block:clamp(48px,8vw,112px)}
+.hero h1{font-size:clamp(44px,7.4vw,84px);line-height:.98;letter-spacing:-.035em}
+.hero .lead{color:var(--mute);max-width:40ch;font-size:clamp(18px,2vw,21px);margin:28px 0 32px}
+.kick{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;margin-bottom:24px}
+.kick::before{content:"";width:12px;height:12px;background:var(--acc);outline:1px solid var(--ink)}
+.logo{aspect-ratio:1/1;width:100%;max-width:400px;justify-self:end;border-radius:14px;overflow:hidden;outline:1px solid var(--line);box-shadow:0 40px 80px -40px rgba(0,0,0,.5);animation:float 7s ease-in-out infinite}
+.logo svg{display:block;width:100%;height:100%}
+.logo g{transform-origin:110px 360px;animation:sway 5s 2.2s ease-in-out infinite}
+.logo .crook{stroke-dasharray:420;animation:draw 1.8s .2s cubic-bezier(.6,0,.2,1) backwards}
+.logo .spark{stroke-dasharray:26 800;stroke-dashoffset:30;animation:spark 5s 2.2s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes draw{from{stroke-dashoffset:420}}
+@keyframes sway{0%,100%{transform:rotate(0)}30%{transform:rotate(2.5deg)}65%{transform:rotate(-2deg)}}
+@keyframes spark{0%{stroke-dashoffset:30;opacity:0}8%{opacity:1}55%{opacity:1}65%,100%{stroke-dashoffset:-410;opacity:0}}
+@media (prefers-reduced-motion:reduce){.logo svg .crook{animation:draw 1.8s .2s cubic-bezier(.6,0,.2,1) backwards!important}.logo .spark{opacity:0}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.logo{justify-self:start;max-width:220px;order:-1}.brand span{font-size:15px}}
+</style>
+<div class="top"><nav class="w">
+<a class="brand" href="#top"><svg viewBox="0 0 400 400" width="34" height="34" aria-hidden="true"><rect width="400" height="400" fill="#111"/><path d="M110 360V130a50 50 0 1 1 100 0v14" fill="none" stroke="#f2f2ef" stroke-width="12" stroke-linecap="round"/></svg><span>Game Shepherd</span></a>
+<div class="tg" role="group" aria-label="Language"><button type="button" id="b-en" aria-pressed="true">EN</button><button type="button" id="b-es" aria-pressed="false">ES</button></div>
+</nav></div>
+
+<header class="w hero" id="top">
+<div>
+<div class="kick">Diego (Teddy) Debenedetti</div>
+<h1><span class="en">Making Games with Gamers.</span><span class="es">Haciendo juegos con gamers.</span></h1>
+<p class="lead"><span class="en">I connect people, make games and shepherd production... I pour my ideas and experience into how you create and how you produce, so things actually get made.</span><span class="es">Conecto personas, hago juegos y acompaño la producción... vuelco mis ideas y mi experiencia en la forma de crear y de producir, para que las cosas salgan.</span></p>
+<div class="ctas"><a class="cta" href="https://www.linkedin.com/search/results/all/?keywords=Diego%20Debenedetti%20Game%20Shepherd"><span class="en">Talk to me on LinkedIn</span><span class="es">Hablemos en LinkedIn</span><i>→</i></a><a class="cta alt" href="mailto:teddygameshepherd@gmail.com"><span class="en">Send me an email</span><span class="es">Mandame un email</span><i>→</i></a></div>
+</div>
+<div class="logo"><svg viewBox="0 0 400 400" role="img" aria-label="Game Shepherd logo"><rect width="400" height="400" fill="#111"/><g fill="none" stroke-linecap="round"><path class="crook" d="M110 360V130a50 50 0 1 1 100 0v14" stroke="#f2f2ef" stroke-width="10"/><path class="spark" d="M110 360V130a50 50 0 1 1 100 0v14" stroke="#ffe600" stroke-width="10"/></g></svg></div>
+</header>
+
+<style>
+.stats{border-block:1px solid var(--line);padding-block:0}
+.stats .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.stats div{padding:clamp(24px,4vw,40px) clamp(12px,3vw,32px);border-inline-start:1px solid var(--line)}
+.stats div:first-child{border:0;padding-inline-start:0}
+.stats b{display:block;font-size:clamp(34px,5.5vw,60px);font-weight:500;line-height:1;letter-spacing:-.03em}
+.stats span span,.stats div>span{color:var(--mute);font-size:15px}
+@media(max-width:560px){.stats .w{grid-template-columns:minmax(0,1fr)}.stats div{border:0;border-top:1px solid var(--line);padding-inline:0}.stats div:first-child{border:0}}
+</style>
+<section class="stats"><div class="w" id="stats"></div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--plane);padding:clamp(24px,3vw,36px);border-radius:14px;border:1px solid transparent;display:flex;flex-direction:column;gap:12px;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-6px);border-color:var(--ink);box-shadow:0 24px 40px -28px rgba(0,0,0,.5)}
+.card h3{font-size:23px}
+.card small{color:var(--mute);font-size:14px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:820px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="w">
+<h2 data-rv><span class="en">How I can help you</span><span class="es">En qué te puedo ayudar</span></h2>
+<div class="cards" id="cards"></div>
+</section>
+
+<style>
+.band{background:var(--ink);color:var(--bg)}
+.bel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.bel h3{font-size:22px;margin-bottom:10px}
+.bel h3::before{content:"";display:block;width:14px;height:14px;background:var(--acc);margin-bottom:18px}
+.bel p{opacity:.74}
+@media(max-width:820px){.bel{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="w">
+<h2 data-rv><span class="en">How I think about making games</span><span class="es">Cómo pienso el hacer juegos</span></h2>
+<div class="bel" id="bel"></div>
+</div></section>
+
+<style>
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.game{border:1px solid var(--line);border-radius:14px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:10px;transition:transform .3s ease,border-color .3s ease}
+.game:hover{transform:translateY(-4px);border-color:var(--ink)}
+.game h3{font-size:24px}
+.game small{color:var(--mute);font-size:14px}
+.game p{color:var(--mute)}
+.game .mine{color:var(--ink);padding-top:12px;margin-top:auto;border-top:1px solid var(--line)}
+.game .mine b{display:block;font-size:14px;font-weight:600;margin-bottom:2px}
+.game .mine b::before{content:"";display:inline-block;width:9px;height:9px;background:var(--acc);outline:1px solid var(--ink);margin-inline-end:8px}
+@media(max-width:820px){.games{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="w">
+<h2 data-rv><span class="en">Games I've helped make</span><span class="es">Juegos que ayudé a hacer</span></h2>
+<div class="games" id="games"></div>
+</section>
+
+<style>
+.jam{padding-top:0}
+.jam>p{color:var(--mute);max-width:56ch;margin:-20px 0 32px}
+.jams{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.jams a{display:flex;flex-direction:column;gap:4px;background:var(--plane);border:1px solid transparent;border-radius:12px;padding:18px 20px;text-decoration:none;min-height:44px;transition:transform .25s ease,border-color .25s ease}
+.jams a:hover{transform:translateY(-3px);border-color:var(--ink)}
+.jams a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.jams b{font-weight:600}.jams small{color:var(--mute);font-size:14px}.jams em{font-style:normal;font-size:14px;color:var(--mute)}
+.more{display:inline-block;margin-top:28px;font-weight:600}
+</style>
+<section class="w jam">
+<h2 data-rv><span class="en">Jam games and experiments</span><span class="es">Juegos de jam y experimentos</span></h2>
+<p data-rv><span class="en">Small games made fast, with friends, for the love of it... all on itch.io.</span><span class="es">Juegos chicos hechos rápido, con amigos, por amor al arte... todos en itch.io.</span></p>
+<div class="jams" id="jams"></div>
+<a class="more" href="https://incteddy.itch.io/"><span class="en">See them all on itch.io →</span><span class="es">Verlos todos en itch.io →</span></a>
+</section>
+
+<style>
+.path{background:var(--plane)}
+.row{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr) minmax(0,1.3fr);gap:6px 24px;padding-block:18px;border-top:1px solid var(--line);align-items:baseline}
+.row span{color:var(--mute);font-variant-numeric:tabular-nums}.row b{font-weight:600}.row p{color:var(--mute)}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="path"><div class="w">
+<h2 data-rv><span class="en">The road so far</span><span class="es">El camino hasta acá</span></h2>
+<div id="rows"></div>
+</div></section>
+
+<style>
+.favs{padding-block:clamp(40px,6vw,72px)}
+.favs b{display:block;font-weight:600;margin-bottom:10px}
+.favs p{font-size:14px;line-height:1.8;color:var(--mute);max-width:none}
+</style>
+<section class="w favs" data-rv>
+<b><span class="en">Some of my favorite games</span><span class="es">Algunos de mis juegos favoritos</span></b>
+<p>Kenshi · The Forest · 7 Days to Die · Core Keeper · Hell Let Loose · Company of Heroes · Divinity: Original Sin · Wartales · Max Payne · Soul Reaver · Silent Hill · Rocket League · Super Smash Bros. · Risk of Rain · Ultimate Chicken Horse · Chivalry · Payday 2 · Dune: Awakening · Call of Duty 2 · Rise of Nations · Warcraft III · Quake III · Tony Hawk's Pro Skater 2 · Journey · Peak · Lethal Company · Tekken 3 · Marvel vs. Capcom · Diablo II · Star Wars: The Phantom Menace · The Elder Scrolls: Oblivion · Civilization III · Heroes III... <span class="en">and SO MANY MORE.</span><span class="es">y MUCHOS MÁS.</span></p>
+</section>
+
+<style>
+.end{background:var(--acc);color:var(--accInk)}
+.end h2{font-size:clamp(36px,6vw,68px);max-width:16ch;letter-spacing:-.03em;margin-bottom:20px}
+.end p{max-width:48ch;font-size:19px;margin-bottom:32px}.end .ctas{margin:0}
+.end .cta{background:var(--accInk);color:var(--acc)}.end .cta.alt{background:none;color:var(--accInk)}.end .mail{color:var(--accInk);opacity:.75}
+footer{padding-block:28px;color:var(--mute);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+<section class="end"><div class="w" data-rv>
+<h2><span class="en">Making a game? Tell me about it.</span><span class="es">¿Estás haciendo un juego? Contámelo.</span></h2>
+<p><span class="en">Solo dev, tiny team, studio, jam idea or half‑finished dream... I want to hear it.</span><span class="es">Dev solo, equipo chico, estudio, idea de jam o sueño a medio terminar... quiero escucharlo.</span></p>
+<div class="ctas"><a class="cta" href="https://www.linkedin.com/search/results/all/?keywords=Diego%20Debenedetti%20Game%20Shepherd"><span class="en">Find me on LinkedIn</span><span class="es">Encontrame en LinkedIn</span><i>→</i></a><a class="cta alt" href="mailto:teddygameshepherd@gmail.com"><span class="en">Send me an email</span><span class="es">Mandame un email</span><i>→</i></a></div>
+</div></section>
+<footer class="w"><span>Diego (Teddy) Debenedetti · Game Shepherd</span><span>Uruguay · Gamer First</span></footer>
+
+<script>
+{
+const t=(en,es)=>`<span class="en">${en}</span><span class="es">${es}</span>`;
+const $=id=>document.getElementById(id);
+const set=l=>{document.body.setAttribute('data-lang',l);document.documentElement.lang=l;$('b-en').setAttribute('aria-pressed',String(l==='en'));$('b-es').setAttribute('aria-pressed',String(l==='es'));try{localStorage.setItem('lang',l)}catch(e){}};
+$('b-en').addEventListener('click',()=>set('en'));
+$('b-es').addEventListener('click',()=>set('es'));
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+set(saved==='es'||saved==='en'?saved:((navigator.language||'').toLowerCase().startsWith('es')?'es':'en'));
+
+const stats=[
+ ["50M+","players reached by games I worked on","jugadores alcanzados por juegos en los que trabajé"],
+ ["20+","games and apps... from jam experiments to console releases","juegos y apps... de experimentos de jam a lanzamientos en consola"],
+ ["2012","building software and teams since","haciendo software y equipos desde"]
+];
+$('stats').innerHTML=stats.map((s,i)=>`<div data-rv style="--d:${i*.1}s"><b>${s[0]}</b><span>${t(s[1],s[2])}</span></div>`).join('');
+
+const cards=[
+ ["Production advice","Consejos de producción","Stuck, late or drowning in scope? We look at your game together and find the next real step.","¿Trabado, atrasado o ahogado en alcance? Miramos tu juego juntos y encontramos el próximo paso real.","For creators and small teams","Para creadores y equipos chicos"],
+ ["GameAgile for studios","GameAgile para estudios","My production method... creative exploration, fast prototypes, team autonomy. Already running on live games with millions of players.","Mi método de producción... exploración creativa, prototipos rápidos, autonomía del equipo. Ya funciona en juegos en vivo con millones de jugadores.","For studios and teams","Para estudios y equipos"],
+ ["How to build your game","Cómo construir tu juego","From idea to prototype to launch... what to build first, what to cut, what to test, and how to use new tools without losing your voice.","De la idea al prototipo y al lanzamiento... qué hacer primero, qué cortar, qué probar y cómo usar herramientas nuevas sin perder tu voz.","For anyone with an idea","Para cualquiera con una idea"]
+];
+$('cards').innerHTML=cards.map((c,i)=>`<div class="card" data-rv style="--d:${i*.1}s"><h3>${t(c[0],c[1])}</h3><p>${t(c[2],c[3])}</p><small>${t(c[4],c[5])}</small></div>`).join('');
+
+const bel=[
+ ["The what and the why come first","El qué y el porqué van primero","Tools change. A reason to exist doesn't. Every project starts with what it's for and who it's for.","Las herramientas cambian. La razón de existir no. Todo proyecto arranca con para qué es y para quién."],
+ ["Make things together","Hacer cosas juntos","AI won't ruin games if we keep making them with each other and sharing them. I'm on the side of people.","La IA no va a arruinar los juegos si seguimos haciéndolos entre nosotros y compartiéndolos. Estoy del lado de la gente."],
+ ["Gamer first","Gamer primero","I gather people who want to make things... prototype labs, funding, talks. Production should enable creativity, not restrict it.","Reúno gente que quiere hacer cosas... laboratorios de prototipos, financiamiento, charlas. La producción tiene que habilitar la creatividad, no frenarla."]
+];
+$('bel').innerHTML=bel.map((b,i)=>`<div data-rv style="--d:${i*.1}s"><h3>${t(b[0],b[1])}</h3><p>${t(b[2],b[3])}</p></div>`).join('');
+
+const games=[
+ ["Snoopy Pop","Bubble shooter · iOS, Android","Bubble shooter · iOS, Android",
+  "Bubble‑popping adventures with Snoopy and the Peanuts gang.",
+  "Aventuras de burbujas con Snoopy y la pandilla de Peanuts.",
+  "Where I crossed over... I joined as a Unity developer building features and quickly moved into technical production, between product and technology.",
+  "Donde crucé de lado... entré como desarrollador Unity haciendo features y rápido pasé a la producción técnica, entre producto y tecnología."],
+ ["BitLife","Life simulator · iOS, Android","Simulador de vida · iOS, Android",
+  "You live a whole life in text, from childhood to old age... careers, relationships and surprises, where every choice changes the story.",
+  "Vivís una vida entera en texto, de la infancia a la vejez... carreras, relaciones y sorpresas, donde cada decisión cambia la historia.",
+  "Led production of an AI‑powered live translation system that let three separate BitLife products become one, working side by side with linguists. I also designed the production method both teams adopted... it carried the game's biggest features, like Ribbons.",
+  "Lideré la producción de un sistema de traducción en vivo con IA que permitió unir tres productos de BitLife en uno, trabajando codo a codo con lingüistas. También diseñé el método de producción que adoptaron los dos equipos... sostuvo los features más grandes del juego, como Ribbons."],
+ ["Panda Pop","Bubble shooter · iOS, Android","Bubble shooter · iOS, Android",
+  "Aim, match the bubbles and rescue baby pandas through levels that keep getting trickier.",
+  "Apuntá, combiná burbujas y rescatá pandas bebé en niveles cada vez más difíciles.",
+  "Worked from the Central Tech team, building and maintaining internal tools and technology shared by several games, with Panda Pop as the main focus.",
+  "Trabajé desde el equipo de Central Tech, creando y manteniendo herramientas y tecnología internas compartidas por varios juegos, con Panda Pop como foco principal."],
+ ["TurtleEngine","Game engine · my own project","Motor de juegos · proyecto propio",
+  "A proprietary game engine, built from scratch.",
+  "Un motor de juegos propietario, hecho desde cero.",
+  "All of it. It's how I keep my hands in the craft... and why I can talk tech with the engineers on any team.",
+  "Todo. Es mi forma de seguir con las manos en el oficio... y la razón por la que puedo hablar de tecnología con los ingenieros de cualquier equipo."],
+ ["Disney Emoji Blitz","Match‑3 puzzle · iOS, Android","Puzzle match‑3 · iOS, Android",
+  "Fast match‑3 with Disney and Pixar characters as collectible emojis, with missions and events that never stop.",
+  "Match‑3 rápido con personajes de Disney y Pixar como emojis coleccionables, con misiones y eventos que no paran.",
+  "Technical producer in a game driven by a constant flow of new content... I kept teams aligned around huge volumes of assets and helped improve the LiveOps tools.",
+  "Productor técnico en un juego movido por un flujo constante de contenido nuevo... mantuve a los equipos alineados sobre volúmenes enormes de assets y ayudé a mejorar las herramientas de LiveOps."],
+ ["Spikeball","Competitive sports · PlayStation, Xbox, Steam","Deporte competitivo · PlayStation, Xbox, Steam",
+  "The energy of real Spikeball as a video game... fast, strategic matches online or with friends.",
+  "La energía del Spikeball real hecha videojuego... partidos rápidos y estratégicos, online o con amigos.",
+  "Helped polish the first prototype into a release‑ready game, then coordinated the console ports and every store submission... dev, QA and release, all the way to launch.",
+  "Ayudé a pulir el primer prototipo hasta dejarlo listo para salir, y después coordiné los ports a consola y cada envío a las tiendas... desarrollo, QA y release, hasta el lanzamiento."],
+ ["JoyAR","Augmented reality app · iOS, Android","App de realidad aumentada · iOS, Android",
+  "The Tooth Fairy app... 3D characters that show up and play in your real room.",
+  "La app del Ratón Pérez... personajes 3D que aparecen y juegan en tu cuarto real.",
+  "Producer and part of the app design. I coordinated development while helping define the interactions, the experience and the core features... one foot in production, one in design.",
+  "Productor y parte del diseño de la app. Coordiné el desarrollo mientras ayudaba a definir las interacciones, la experiencia y los features principales... un pie en producción y otro en diseño."],
+ ["Millionaire Mansion","Casino · iOS, Android","Casino · iOS, Android",
+  "A casino‑style game with 3D slot machines and interactive rooms.",
+  "Un juego estilo casino con tragamonedas 3D y espacios interactivos.",
+  "Technical producer for a team that owned its own development lane... feature implementation and backend, with day‑to‑day priorities and delivery on me.",
+  "Productor técnico de un equipo con su propio carril de desarrollo... implementación de features y backend, con las prioridades del día a día y la entrega a mi cargo."]
+];
+$('games').innerHTML=games.map((g,i)=>`<article class="game" data-rv style="--d:${(i%2)*.08}s"><h3>${g[0]}</h3><small>${t(g[1],g[2])}</small><p>${t(g[3],g[4])}</p><p class="mine"><b>${t('My part','Mi parte')}</b>${t(g[5],g[6])}</p></article>`).join('');
+
+const G={Adventure:"Aventura",Simulation:"Simulación",Action:"Acción",Survival:"Supervivencia",Platformer:"Plataformas",Shooter:"Shooter",Game:"Juego"};
+const T="https://turtlegamestudio.itch.io/",I="https://incteddy.itch.io/";
+const jams=[
+ ["Desert of Nefertiti",T+"desert-of-nefertiti","Adventure"],
+ ["Bomb Office",T+"bomb-office","Simulation"],
+ ["Pillow Valley","https://mzspn93.itch.io/pillow-valley","Game"],
+ ["Rigas: The Star With A Hammer",I+"rigas-star-with-a-hammer","Action"],
+ ["Oniria",I+"oniria","Adventure"],
+ ["SigmaOrange",T+"sigmaorange","Action","Find your lost orange half and feel whole again.","Encontrá tu media naranja perdida y volvé a sentirte completo."],
+ ["4 Seasons to be Reborn",T+"4-seasons-to-be-reborn","Action","Switch seasons with your powers to help Mother Earth.","Cambiá las estaciones con tus poderes para ayudar a la Madre Tierra."],
+ ["D-Lay Guetta Party Hard",T+"delay-guetta-party-hard","Action"],
+ ["Vinmesland",T+"vinmesland","Survival","Rescue as many souls as you can on your journey.","Rescatá todas las almas que puedas en tu viaje."],
+ ["School of Fish",T+"school-of-fish","Action"],
+ ["Deep Sewers",T+"deep-sewers","Platformer","Explore dark sewers and clean up the acid.","Explorá cloacas oscuras y limpiá el ácido."],
+ ["Liver 9",I+"liver-9","Shooter","Hunt the monster inside an old elementary school.","Cazá al monstruo dentro de una vieja escuela primaria."],
+ ["The Hunt","https://ilbini.itch.io/the-hunt","Survival"],
+ ["Relax With Shapes",I+"relax-with-shapes","Game"],
+ ["Lost In Tokyo",T+"lost-in-tokyo","Platformer"]
+];
+$('jams').innerHTML=jams.map((j,i)=>`<a href="${j[1]}" data-rv style="--d:${(i%4)*.05}s"><b>${j[0]}</b><small>${t(j[2],G[j[2]])}</small>${j[3]?`<em>${t(j[3],j[4])}</em>`:''}</a>`).join('');
+
+const rows=[
+ ["2024 – now","2024 – hoy","Trick Studios","Producer... Unity, Unreal, console submissions, LiveOps.","Productor... Unity, Unreal, certificación en consolas, LiveOps."],
+ ["2021 – 2024","2021 – 2024","Jam City","Technical producer and game engineer on live mobile hits.","Productor técnico e ingeniero en juegos mobile en vivo."],
+ ["2020 – 2021","2020 – 2021","Turtle Games","Producer and Unity developer on web game MVPs.","Productor y desarrollador Unity en MVPs de juegos web."],
+ ["2018 – 2020","2018 – 2020","Shanghai Excell Biological Technology","Operations manager between Uruguay and China... led a custom ERP build.","Gerente de operaciones entre Uruguay y China... lideré un ERP a medida."],
+ ["2012 – 2016","2012 – 2016","CIEMSA","Software engineer... workflows and internal portals.","Ingeniero de software... workflows y portales internos."],
+ ["On my own","Por mi cuenta","3D medical software","Proprietary 3D tool for medical scans and scoliosis treatment.","Software 3D propietario para escaneos médicos y tratamiento de escoliosis."]
+];
+$('rows').innerHTML=rows.map(r=>`<div class="row" data-rv><span>${t(r[0],r[1])}</span><b>${r[2]}</b><p>${t(r[3],r[4])}</p></div>`).join('');
+
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+ document.querySelectorAll('[data-rv]').forEach(e=>{e.classList.add('rv');io.observe(e)});
+}
+}
+</script>
+</body>
+</html>
