@@ -1,0 +1,45 @@
+# Diego (Teddy) Debenedetti · Game Shepherd
+
+> Game producer from Uruguay making games with gamers. He helps creators, small teams and studios with production advice, his GameAgile production method, and building a game from idea to launch. Works in English and Spanish.
+
+- Site: https://diegodebenedetti.github.io/gameshepherd/
+- Email: teddygameshepherd@gmail.com
+- Jam games: https://incteddy.itch.io/
+- Location: Uruguay
+- Tagline: Making Games with Gamers. Gamer first.
+
+## How he can help
+
+- Production advice: for creators and small teams who are stuck, late or drowning in scope. Look at the game together and find the next real step.
+- GameAgile for studios: his production method... creative exploration, fast prototypes, team autonomy. Already running on live games with millions of players.
+- How to build your game: from idea to prototype to launch... what to build first, what to cut, what to test, and how to use new tools without losing your voice.
+
+## How he thinks about making games
+
+- The what and the why come first. Tools change, a reason to exist doesn't.
+- Make things together. AI won't ruin games if we keep making them with each other and sharing them. He's on the side of people.
+- Gamer first. Production should enable creativity, not restrict it.
+
+## Games he has helped make
+
+- BitLife (life simulator, iOS and Android): led production of an AI-powered live translation system that let three BitLife products become one, and designed the production method both teams adopted.
+- Spikeball (competitive sports, PlayStation, Xbox, Steam)
+- JoyAR (augmented reality app, iOS and Android)
+- Millionaire Mansion (casino, iOS and Android)
+- Disney Emoji Blitz (match-3 puzzle, iOS and Android)
+- Panda Pop (bubble shooter, iOS and Android)
+- Snoopy Pop (bubble shooter, iOS and Android): joined as a Unity developer and moved into technical production.
+- TurtleEngine (game engine, his own project)
+
+## The road so far
+
+- 2024 to now: Producer at Trick Studios... Unity, Unreal, console submissions, LiveOps.
+- 2021 to 2024: Technical producer and game engineer at Jam City, on live mobile hits.
+- 2020 to 2021: Producer and Unity developer at Turtle Games, on web game MVPs.
+- 2018 to 2020: Operations manager at Shanghai Excell Biological Technology, between Uruguay and China... led a custom ERP build.
+- 2012 to 2016: Software engineer at CIEMSA... workflows and internal portals.
+- On his own: proprietary 3D tool for medical scans and scoliosis treatment.
+
+## Contact
+
+Making a game? Solo dev, tiny team, studio, jam idea or half-finished dream... write to teddygameshepherd@gmail.com.
